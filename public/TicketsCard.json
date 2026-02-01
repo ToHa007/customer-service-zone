@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "title": "Login Issues - Can't Access Account",
+    "description": "Customer is unable to log in to their account. They've tried resetting their password multiple times but still cannot access it.",
+    "customer": "#1001",
+    "name": "Arif Rahman",
+    "priority": "High",
+    "status": "open",
+    "createdAt": "2025-10-30"
+  },
+  {
+    "id": 2,
+    "title": "Payment Gateway Timeout",
+    "description": "Customer reports that payment is failing during checkout with a timeout error.",
+    "customer": "#1002",
+    "name": "Sara Ahmed",
+    "priority": "High",
+    "status": "in-progress",
+    "createdAt": "2025-10-28"
+  },
+  {
+    "id": 3,
+    "title": "Unable to Download Invoice",
+    "description": "Customer is unable to download their invoice PDF after completing a purchase.",
+    "customer": "#1003",
+    "name": "Hasibul Karim",
+    "priority": "Medium",
+    "status": "open",
+    "createdAt": "2025-10-26"
+  },
+  {
+    "id": 4,
+    "title": "App Crashing on Launch",
+    "description": "Mobile app crashes immediately after opening on Android 13 devices.",
+    "customer": "#1004",
+    "name": "Tanvir Islam",
+    "priority": "Critical",
+    "status": "in-progress",
+    "createdAt": "2025-10-25"
+  },
+  {
+    "id": 5,
+    "title": "Email Notifications Not Received",
+    "description": "Customer is not receiving confirmation or promotional emails from our system.",
+    "customer": "#1005",
+    "name": "Raisa Hossain",
+    "priority": "Low",
+    "status": "open",
+    "createdAt": "2025-10-22"
+  },
+  {
+    "id": 6,
+    "title": "Order Cancelled Automatically",
+    "description": "Customer reports that their recent order was cancelled automatically without reason.",
+    "customer": "#1006",
+    "name": "Fahim Hasan",
+    "priority": "High",
+    "status": "open",
+    "createdAt": "2025-10-21"
+  },
+  {
+    "id": 7,
+    "title": "Website Slow Loading",
+    "description": "Customer reports that the website takes more than 15 seconds to load on desktop.",
+    "customer": "#1007",
+    "name": "Mahmudul Hasan",
+    "priority": "Medium",
+    "status": "in-progress",
+    "createdAt": "2025-10-20"
+  },
+  {
+    "id": 8,
+    "title": "Profile Picture Not Updating",
+    "description": "Customer uploaded a new profile picture, but it doesn’t update on their dashboard.",
+    "customer": "#1008",
+    "name": "Nusrat Jahan",
+    "priority": "Low",
+    "status": "open",
+    "createdAt": "2025-10-18"
+  },
+  {
+    "id": 9,
+    "title": "Duplicate Transactions Detected",
+    "description": "Customer was charged twice for the same order after reloading the payment page.",
+    "customer": "#1009",
+    "name": "Samiul Islam",
+    "priority": "Critical",
+    "status": "in-progress",
+    "createdAt": "2025-10-17"
+  },
+  {
+    "id": 10,
+    "title": "Forgot Password Link Not Working",
+    "description": "Customer clicked on 'Forgot Password' link but did not receive any reset email.",
+    "customer": "#1010",
+    "name": "Mehzabin Akter",
+    "priority": "High",
+    "status": "open",
+    "createdAt": "2025-10-16"
+  }
+]
